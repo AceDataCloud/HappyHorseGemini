@@ -1,5 +1,7 @@
 <!-- Generated from README.md by AceDataCloud/Index plans/plugin-readme-audit/render_channel_readmes.py. -->
 
+New installations use `gemini extensions install https://github.com/AceDataCloud/HappyHorseMCP`. On an existing installation, run `gemini extensions update happyhorse-by-ace-data-cloud`, accept the migration release and check for updates again to switch sources. The extension and credential setting names are preserved. For installations pinned to an old tag, install from the new repository URL.
+
 # HappyHorse by Ace Data Cloud for Gemini CLI
 
 Use HappyHorse video generation/editing and retrieve the original task from Gemini CLI. **Ace Data Cloud** provides this independent integration; it is not an official HappyHorse or Google product and does not add a main-model provider.
